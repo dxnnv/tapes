@@ -291,7 +291,6 @@ Update first (`tapes --version`), then re-run with `--logging` and [open an issu
 
 - [x] GUI → [tapes-deck](https://github.com/LilaccFlowerr/tapes-deck)
 - [x] Dependency checking
-- [ ] Colored output
 
 
 ## Contributing
