@@ -27,7 +27,7 @@ pub enum Commands {
     /// Insert a tape from the library or an arbitrary path.
     Insert {
         /// Library name (e.g. `dms`). Defaults to manifest name with --path or default_tape in config.
-        #[arg(add = ArgValueCompleter::new(TapeCompleter), long, short)]
+        #[arg(add = ArgValueCompleter::new(TapeCompleter))]
         name: Option<String>,
         /// Arbitrary tape directory (e.g. a cloned ii-end4 fork).
 
